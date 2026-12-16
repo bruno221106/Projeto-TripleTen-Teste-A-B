@@ -66,14 +66,6 @@ Entretanto, o grupo experimental não atingiu o objetivo de melhoria de 10% em t
 
 Dessa forma, os resultados não justificaram a implementação da nova versão naquele momento, sendo recomendada uma nova avaliação do experimento após a revisão dos pontos identificados.
 
-## 📂 Arquivo do projeto
-
-O notebook completo está disponível neste repositório:
-
-`Projeto TripleTen Teste.ipynb`
-
-Nele estão documentadas as etapas de preparação dos dados, análise exploratória, avaliação do funil de conversão, testes estatísticos e conclusões.
-
 ## 👨‍💻 Autor
 
 **Bruno Mussa**
